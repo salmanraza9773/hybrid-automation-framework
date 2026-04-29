@@ -1,0 +1,23 @@
+register - //a[normalize-space()='Register']
+
+firstName- //input[@id='customer.firstName']
+lastName- //input[@id='customer.lastName']
+address- //input[@id='customer.address.street']
+city- //input[@id='customer.address.city']
+state- //input[@id='customer.address.state']
+zipCode- //input[@id='customer.address.zipCode']
+phone- //input[@id='customer.phoneNumber']
+ssn- //input[@id='customer.ssn']
+
+userName- //input[@id='customer.username']
+password- //input[@id='customer.password']
+confirm- //input[@id='repeatedPassword']
+
+register- //input[@value='Register'] 
+
+expectedText- Your account was created successfully. You are now logged in.
+SuccessfulMsg- //p[contains(text(),'Your account was created successfully. You are now')]
+
+logout- //a[normalize-space()='Log Out']
+
+//*[@id="customerForm"]/table/tbody/tr[13]/td[2]/input
